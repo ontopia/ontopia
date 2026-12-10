@@ -1,5 +1,7 @@
 
-header { package net.ontopia.topicmaps.query.parser; }
+header {
+  package net.ontopia.topicmaps.query.parser; 
+}
 
 {
  import java.util.Iterator;

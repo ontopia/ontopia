@@ -1,5 +1,7 @@
 
-header { package net.ontopia.topicmaps.utils.ltm; }
+header {
+  package net.ontopia.topicmaps.utils.ltm;
+}
 
 {
   import java.io.Reader;
