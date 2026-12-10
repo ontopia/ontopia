@@ -150,6 +150,7 @@
 					<version>2.2</version>
 					<executions>
 						<execution>
+							<?m2e execute onConfiguration,onIncremental?>
 							<goals>
 								<goal>generate</goal>
 							</goals>
@@ -162,6 +163,7 @@
 					<version>1.9.1</version>
 					<executions>
 						<execution>
+							<?m2e execute onConfiguration,onIncremental?>
 							<goals>
 								<goal>generate</goal>
 							</goals>
