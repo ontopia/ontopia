@@ -57,7 +57,7 @@ jobs:
 
       - name: Build distribution
         run: |
-          mvn -B -Dstyle.color=always verify -Pontopia-distribution-tomcat -DskipTests -Djetty.skip=true
+          mvn -B -Dstyle.color=always verify -Pontopia-distribution-tomcat -DskipTests -DskipITs -Djetty.skip=true
           cp ontopia-distribution-tomcat/target/ontopia-distribution-tomcat-*.zip ontopia-${{env.VERSION}}.zip
 
       - name: Save distribution
