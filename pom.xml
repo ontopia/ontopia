@@ -253,7 +253,6 @@
 					<artifactId>license-maven-plugin</artifactId>
 					<version>2.10.1</version>
 					<configuration>
-						<verbose>false</verbose>
 						<licenseName>apache_v2</licenseName>
 						<addJavaLicenseAfterPackage>false</addJavaLicenseAfterPackage>
 						<processStartTag>#!</processStartTag>
